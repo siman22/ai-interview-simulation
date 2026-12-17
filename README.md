@@ -14,6 +14,8 @@ for the *AI in Accounting and Business* course. There are two versions:
 
 Both versions use the course knowledge base in `knowledge/`.
 
+**Live website:** https://siman22-ai-interview-simulator.streamlit.app/
+
 ## Knowledge base
 
 | Path | Contents |
